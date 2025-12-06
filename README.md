@@ -24,6 +24,10 @@
 
 - Screenshot
 
+  ![](/img/1c.jpg)
+
+  Pembagian subnet
+
   ![](/img/1a.jpg)
 
   Perhitungan subnetting dengan VLSM
@@ -32,9 +36,11 @@
 
   Diagram/Tree VLSM
 
-  ![](/img/1c.jpg)
+  ![](/img/tabelsubnetting.jpg)
 
-  Pembagian subnet
+  Tabel Subnetting
+
+  <br>
 
 - Explanation
 
